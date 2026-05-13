@@ -1,0 +1,211 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html , body{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    
+}
+
+.mainCon{
+     height: 100%;
+    width: 100%;
+    background-image: url(./DHbackground.png);
+    background-position: center;
+    background-size: contain;
+    overflow-x: hidden;
+}
+
+header{
+    height: 10%;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+header img{
+    height: auto;
+    width: 10%;
+    object-fit: cover;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    color: white;
+}
+
+nav p{
+    font-size: 14px;
+}
+
+header button{
+    padding: 10px 20px;
+    border-radius: 50px;
+    color: white;
+    background: transparent;
+    border: 1px solid rgb(8, 163, 140);
+}
+
+#section-1{
+    height: 65%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    margin-left: 5.3rem;
+}
+
+#section-1 .sect1L{
+    display: flex;
+    justify-content: flex-start;
+    align-items: start;
+    flex-direction: column;
+   gap: 10px;
+}
+
+.sect1L #p1{
+    font-size: 20px;
+    color: #00FFC3;
+}
+.sect1L h1{
+    font-size: 4.6rem;
+    line-height: 5rem;
+    font-family: "Michroma", sans-serif;
+}
+
+.sect1L h1 span{
+    color:#00FFC3;
+  
+}
+
+.sect1L #p2{
+    font-size: 20px;
+    padding-top: 10px;
+    color: #A0A0A0;
+}
+
+.sect1L #p3{
+    padding-top: 10px;
+    color: #A0A0A0;
+}
+
+.sect1L button{
+    padding: 15px 30px;
+    border-radius: 15px;
+    border: 1px solid #00FFC3;
+    color: white;
+    background: linear-gradient(to right , transparent 50%,#00FFC3);
+    margin-top: 20px;
+}
+
+.sect1R{
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.sect1R .sect1R1{
+    
+    width: 80%;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    margin-left: 9rem;
+    gap: 20xp;
+    column-gap: 10px;
+}
+
+.sect1R1 i{
+    color: #00FFC3;
+    padding: 10px 10px;
+    font-size: 2rem;
+    border-radius: 15px;
+    border: 1px solid #00FFC3;
+}
+
+.sect1R1 p{
+    font-size: small;
+    color: #A0A0A0;
+}
+
+.section-2{
+    height: 25%;
+    width: 90%;
+    /* From https://css.glass */
+    background: rgba(30, 14, 14, 0.39);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.39);
+    backdrop-filter: blur(8.9px);
+    -webkit-backdrop-filter: blur(8.9px);
+    border: 1px solid rgba(255, 255, 255, 0.48);
+    margin-left: 4.6rem ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section-2 #sec2R{
+    height: auto;
+    width: 23%;
+    object-fit: contain;
+    position: relative;
+    right: 2%;
+    top: -6%;
+}
+
+.section-2 #sec2L{
+    height: auto;
+    width: 18%;
+    object-fit: contain;
+    position: relative;
+    bottom: 25%;
+}
+
+.section-2 #sect2C{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    gap: 20px;
+}
+
+ #sect2C .sect2{
+    padding: 10px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sect2 .sec2Cp1{
+    font-size: 2rem;
+    color: #00FFC3;
+}
+
+.sec2Cp2{
+    color: #A0A0A0;
+    text-align: center;
+}
+
+.verticleLine{
+    height: 100px;
+    width: 1px ;
+    border: 1px solid #A0A0A0;
+}
